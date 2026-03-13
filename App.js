@@ -20,13 +20,12 @@ export default function App() {
 
   return (
     <ImageBackground
-      source={{url:('https://br.pinterest.com/pin/6614730696541032/')}}
-
+      source={require('./assets/9aa1d87be1d9e0b2a8a6b062480c1293.jpg')}
       resizeMode="cover"
       style={styles.fundo}
     >
 
-      <SafeAreaView style={{ flex: 1, alignItems: 'center' }}>
+      <SafeAreaView style={{ flex: 1 , alignItems: 'center'}}>
 
         <ScrollView style={{ width: '100%' }} contentContainerStyle={{ alignItems: 'center', justifyContent:'center', flex:1 }}>
           
